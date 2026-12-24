@@ -17,10 +17,10 @@ flowchart LR
     L --> T["Signal light"]
 ```
 
-1. The arm waits at its home pose. A part is confirmed when at least two of three readings of the feeder sensor detect it.
+1. The operator starts a cycle from the menu. The arm moves to its home pose and reads the feeder sensor three times; at least two readings must detect a part, otherwise the cycle ends.
 2. The arm picks the part, moves it to the inspection pose and reports the inspection state to the supervisor.
 3. For seven seconds the program reads the sensor result up to ten times per second. One metal reading is enough to classify the part as metal.
-4. Metal parts go to the reject area and the others to the next free pallet position. The pallet state and the reject count are stored in `memoria_oceanix.json`.
+4. Metal parts go to the reject area and the others to the next free pallet position. When the three positions are occupied, the program asks the operator to empty the pallet. The pallet state and the reject count are stored in `memoria_oceanix.json`.
 
 The robot and the supervisor exchange two bits in each direction:
 
@@ -65,7 +65,7 @@ Developed by Alan Ariel Salazar, Anton Dopico and Pablo Barran Franco for the co
 
 | Member | Main contribution |
 |---|---|
-| Alan Ariel Salazar (team lead) | Python controller, robot integration, error handling and persistent state |
+| Alan Ariel Salazar (team lead) | Python controller, robot integration, two-bit protocol with the supervisor, error handling and persistent state |
 | Anton Dopico | Supervisor firmware, inspection logic and I2C protocol |
 | Pablo Barran Franco | Peripheral firmware, signal light hardware and I2C tests |
 
