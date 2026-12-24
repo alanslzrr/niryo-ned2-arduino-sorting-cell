@@ -1,5 +1,7 @@
 # Proyecto Final: Celda Robotizada de Clasificación Oceanix
 
+> Informe original del proyecto, conservado como documento histórico. Las fotografías indicadas con [IMAGEN: ...] no se incluyeron en el repositorio, y las cifras de la sección 8 no tienen registros que las respalden aquí. En la sección 5.1, el pin D2 del Arduino Supervisor figura para DI5 y para DO1; el firmware solo lo usa para DO1, y DI5 se lee desde el robot. La descripción actualizada está en el [README](../README.md).
+
 **Equipo de Desarrollo:**
 - Alan Ariel Salazar
 - Anton Dopico
