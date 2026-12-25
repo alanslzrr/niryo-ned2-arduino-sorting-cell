@@ -1,6 +1,10 @@
 # Niryo Ned2 and Arduino Sorting Cell
 
-Robotic cell that separates metal from non-metal parts. A Niryo Ned2 arm takes a part from a feeder, holds it over an inductive sensor for seven seconds and then places it in a reject area or in one of three pallet positions. A Python program controls the arm. One Arduino supervises the inspection and a second one drives a three-colour signal light. It is a university project by a team of three, based on a case study of the company OCEANIX S.A.
+**Automatic inspection and sorting of metal and non-metal parts.**
+
+This project comes from the need to inspect and separate parts without handling them one by one. Its main value is a complete cycle that runs without intervention for each part: the cell picks it up, inspects it, places it where it belongs and shows its state with a signal light.
+
+The cell combines a robot arm, a sensor and two microcontrollers. A Niryo Ned2 arm takes a part from a feeder, holds it over an inductive sensor for seven seconds and then places it in a reject area or in one of three pallet positions. A Python program controls the arm. One Arduino supervises the inspection and a second one drives a three-colour signal light. It is a university project by a team of three, based on a case study of the company OCEANIX S.A.
 
 **Technologies:** Python, PyNiryo, Arduino (C++), I2C, digital I/O.
 
